@@ -2,7 +2,7 @@ import os
 from io import BytesIO
 
 from django.conf import settings
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from feewaiver.main_models import FeeWaiverWordTemplate
 
 
